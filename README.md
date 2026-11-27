@@ -60,6 +60,17 @@ Sou desenvolvedor e fundador da **[HOX](https://hox.com.br)**. Construo aplicaç
   </a>
 </p>
 
+### 🤖 IA no meu fluxo de trabalho
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Claude-0A0C12?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude" />
+  <img src="https://img.shields.io/badge/Claude%20Code-0A0C12?style=for-the-badge&logo=claudecode&logoColor=D97757" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/Gemini-0A0C12?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" alt="Gemini" />
+  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge" alt="ChatGPT" />
+</p>
+
+Uso IA como parceira de desenvolvimento: para acelerar código, revisar, documentar e prototipar. Assim entrego mais rápido, sem abrir mão da qualidade.
+
 ### 📊 Estatísticas
 
 <p align="center">
