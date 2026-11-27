@@ -75,14 +75,6 @@ Sou desenvolvedor e fundador da **[HOX](https://hox.com.br)**. Construo aplicaç
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=zepaulo45&bg_color=0A0C12&color=9CA3AF&line=6366F1&point=2DD4BF&area=true&area_color=9061F9&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20recentes" alt="Gráfico de atividade" />
 </p>
 
-### 📌 Em destaque
-
-<p align="center">
-  <a href="https://github.com/zepaulo45/hox">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=zepaulo45&repo=hox&hide_border=true&bg_color=0A0C12&title_color=9061F9&icon_color=2DD4BF&text_color=E5E7EB" alt="Repositório HOX" />
-  </a>
-</p>
-
 ---
 
 ### 🤝 Vamos conversar?
